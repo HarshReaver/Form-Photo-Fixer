@@ -29,7 +29,7 @@ Checked on 5 Nov 2026 from the official documents. Rules change, so compare with
 |---|---|---|---|
 | IBPS RRB (CRP RRBs XV) | 200 x 230 px (preferred), 20-50 KB | 140 x 60 px (preferred), 10-20 KB | [CRP RRBs XV notification](https://www.ibps.in/wp-content/uploads/CRP-RRBs-XV-notification.pdf) (guidelines for photograph and signature) |
 | GATE 2027 | 3.5 x 4.5 cm, 200 x 260 to 530 x 690 px, 5-600 KB, JPG. The app makes 413 x 531 px | 250 x 80 to 580 x 180 px, 3-300 KB, JPG. The app makes 450 x 140 px | [GATE 2027 photograph and signature](https://gate2027.iitm.ac.in/photograph_and_signature) |
-| UPSC CAPF (AC) 2026 | 20-200 KB, .jpg. No pixel size is given, the app uses 350 x 450 px | 20-100 KB, .jpg. No pixel size is given, the app uses 500 x 200 px | [Examination Notice No. 08/2026-CAPF, 20.02.2026](https://www.upsc.gov.in/sites/default/files/ExamNotifi_CAPF_AC_Exam_2026_Eng_20022026.pdf) |
+| UPSC CAPF (AC) 2026 | 20-200 KB, .jpg. No pixel size is given, the app uses 350 x 450 px | 20-100 KB, .jpg. No pixel size is given, the app uses 500 x 200 px | [Examination Notice No. 08/2026-CAPF, 20.02.2026](https://www.upsc.gov.in/uploads/2026/07/ExamNotifi_CAPF_AC_Exam_2026_Eng_20022026.pdf) |
 | SSC CHSL 2026 (signature only) | Taken live by the form's camera, no upload | JPEG, 10-20 KB, about 6.0 x 2.0 cm. The app makes 354 x 118 px | [SSC CHSL 2026 notice, 07.09.2026](https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_chsle_2026.pdf) (paragraph 9.6) |
 
 Notes:
